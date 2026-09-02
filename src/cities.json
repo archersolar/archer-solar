@@ -1,0 +1,94 @@
+{
+  "ahmedabad": {
+    "city": "Ahmedabad",
+    "title": "Solar Panels in Ahmedabad | Rooftop Solar Installation | Archer Solar",
+    "intro": "From Thaltej to Maninagar, Ahmedabad rooftops sit under some of the best sunlight in the country. We design systems around what your property actually consumes.",
+    "office": "408 Shilp One, Khyati Circle, Thaltej – Shilaj Road, Thaltej, Ahmedabad 380059",
+    "office_label": "Our Ahmedabad office",
+    "maps": "408+Shilp+One+Khyati+Circle+Thaltej+Shilaj+Road+Ahmedabad+380059",
+    "areas": [
+      "Thaltej & Bodakdev",
+      "Bopal & South Bopal",
+      "Satellite & Vastrapur",
+      "Prahlad Nagar & SG Highway",
+      "Gota & Chandkheda",
+      "Maninagar & Naranpura",
+      "Shela & Shilaj",
+      "Sanand"
+    ]
+  },
+  "vadodara": {
+    "city": "Vadodara",
+    "title": "Solar Panels in Vadodara | Rooftop Solar Installation | Archer Solar",
+    "intro": "Homes, industrial units and commercial buildings across Vadodara are turning unused rooftop into generation. We size each one from its own electricity bill.",
+    "office": "316, Third Floor, Red Coral Complex, Airport Harni Road, Near GADA Circle, Vadodara",
+    "office_label": "Our Vadodara office",
+    "maps": "Red+Coral+Complex+Airport+Harni+Road+GADA+Circle+Vadodara",
+    "areas": [
+      "Alkapuri & Subhanpura",
+      "Gotri & Vasna–Bhayli",
+      "Akota",
+      "Manjalpur & Tarsali",
+      "Harni & Sama",
+      "Karelibaug",
+      "Waghodia Road",
+      "Nizampura"
+    ]
+  },
+  "gandhinagar": {
+    "city": "Gandhinagar",
+    "title": "Solar Panels in Gandhinagar | Rooftop Solar Installation | Archer Solar",
+    "intro": "Sector homes, bungalows and commercial buildings across Gandhinagar have the rooftop area and orientation that make solar straightforward.",
+    "office": "Pandit Dindayal Upadhyay Marg, Kudasan, Gandhinagar 382419",
+    "office_label": "Our Gandhinagar office",
+    "maps": "Pandit+Dindayal+Upadhyay+Marg+Kudasan+Gandhinagar+382419",
+    "areas": [
+      "Kudasan",
+      "Sargasan & Randesan",
+      "Raysan",
+      "Infocity",
+      "Adalaj",
+      "Pethapur",
+      "Sectors 1–30",
+      "Chiloda"
+    ]
+  },
+  "anand": {
+    "city": "Anand",
+    "title": "Solar Panels in Anand | Rooftop Solar Installation | Archer Solar",
+    "intro": "Homes, institutions and agricultural properties around Anand and Vidyanagar are well suited to rooftop solar — and to battery systems where supply is less reliable.",
+    "office": "",
+    "office_label": "Nearest Archer Solar office",
+    "nearest": "Vadodara — 316, Third Floor, Red Coral Complex, Airport Harni Road, Near GADA Circle",
+    "maps": "Red+Coral+Complex+Airport+Harni+Road+GADA+Circle+Vadodara",
+    "areas": [
+      "Vallabh Vidyanagar",
+      "Karamsad",
+      "Mogri",
+      "Bakrol",
+      "Borsad",
+      "Petlad",
+      "Khambhat",
+      "Anklav"
+    ],
+    "nearest_city": "Vadodara"
+  },
+  "godhra": {
+    "city": "Godhra",
+    "title": "Solar Panels in Godhra | Rooftop Solar Installation | Archer Solar",
+    "intro": "Godhra and the surrounding Panchmahal and Mahisagar belt is where Archer Solar has installed the most — homes, farmhouses, shops and industrial units.",
+    "office": "S/4 Trimurti Complex, Gayatri Chokdi, Vavadi, Bujarg Village, Godhra 389001",
+    "office_label": "Our Godhra office",
+    "maps": "Trimurti+Complex+Gayatri+Chokdi+Vavadi+Godhra+389001",
+    "areas": [
+      "Vavadi & Bujarg",
+      "Shehera",
+      "Kalol",
+      "Halol",
+      "Lunawada",
+      "Santrampur",
+      "Limkheda",
+      "Devgadh Baria & Morva Hadaf"
+    ]
+  }
+}

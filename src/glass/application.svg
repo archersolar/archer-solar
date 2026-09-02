@@ -1,0 +1,35 @@
+<svg class="gi" viewBox="0 0 120 120" role="img" aria-label="Application document"><defs>
+  <linearGradient id="giBodyapplication" x1="0.12" y1="0.02" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#d6efff"/>
+    <stop offset="28%" stop-color="#8ed3fb"/>
+    <stop offset="62%" stop-color="#3ea9f0"/>
+    <stop offset="100%" stop-color="#1478c4"/>
+  </linearGradient>
+  <linearGradient id="giRimapplication" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".95"/>
+    <stop offset="42%" stop-color="#bfe6ff" stop-opacity=".45"/>
+    <stop offset="100%" stop-color="#0e6bb0" stop-opacity=".5"/>
+  </linearGradient>
+  <linearGradient id="giFaceapplication" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".97"/>
+    <stop offset="100%" stop-color="#eaf7ff" stop-opacity=".76"/>
+  </linearGradient>
+  <linearGradient id="giRingGapplication" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#8fdcff"/><stop offset="50%" stop-color="#21b2ff"/><stop offset="100%" stop-color="#8fdcff"/>
+  </linearGradient>
+  <radialGradient id="giBadgeapplication" cx="0.35" cy="0.3">
+    <stop offset="0%" stop-color="#7fd4ff"/><stop offset="100%" stop-color="#0f8ad6"/>
+  </radialGradient>
+  <radialGradient id="giGlowapplication">
+    <stop offset="0%" stop-color="#21b2ff" stop-opacity=".38"/>
+    <stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="giShadowapplication">
+    <stop offset="0%" stop-color="#0a4f80" stop-opacity=".34"/>
+    <stop offset="100%" stop-color="#0a4f80" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="giSoftapplication" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="4.2"/>
+  </filter>
+  <clipPath id="giClipapplication"><path d="M32 26a9 9 0 0 1 9-9h29l20 20v52a9 9 0 0 1-9 9H41a9 9 0 0 1-9-9z"/></clipPath>
+</defs><circle cx="60" cy="58" r="54" fill="url(#giGlowapplication)"/><ellipse class="gi-shadow" cx="60" cy="106" rx="30" ry="7" fill="url(#giShadowapplication)"/><g class="gi-orbit"><path d="M13 79.1L12.6 75.7L13.6 72L16.1 67.9L19.8 63.6L24.8 59.3L30.9 55.1L37.8 51.1L45.4 47.4L53.5 44.1L61.8 41.4L70 39.4L77.9 38L85.2 37.3L91.8 37.4L97.4 38.3L101.9 39.8L105.1 42.1L107 44.9" fill="none" stroke="url(#giRingGapplication)" stroke-width="3" stroke-linecap="round" opacity=".42"/></g><g class="gi-body"><path d="M32 26a9 9 0 0 1 9-9h29l20 20v52a9 9 0 0 1-9 9H41a9 9 0 0 1-9-9z" fill="url(#giBodyapplication)"/><g clip-path="url(#giClipapplication)"><ellipse class="gi-spec" cx="44" cy="30" rx="20" ry="13" fill="#ffffff" opacity=".5" filter="url(#giSoftapplication)"/></g><path d="M32 26a9 9 0 0 1 9-9h29l20 20v52a9 9 0 0 1-9 9H41a9 9 0 0 1-9-9z" fill="none" stroke="url(#giRimapplication)" stroke-width="2.2" stroke-linejoin="round"/><g fill="#0a5389" opacity=".26" transform="translate(0,2.2)"><path d="M70 17v13a7 7 0 0 0 7 7h13z" opacity=".55"/><circle cx="60" cy="46" r="9.5"/><path d="M46 68a14 14 0 0 1 28 0z"/><rect x="43" y="76" width="34" height="6.5" rx="3.25"/><rect x="43" y="87" width="24" height="6.5" rx="3.25"/></g><g fill="url(#giFaceapplication)"><path d="M70 17v13a7 7 0 0 0 7 7h13z" opacity=".55"/><circle cx="60" cy="46" r="9.5"/><path d="M46 68a14 14 0 0 1 28 0z"/><rect x="43" y="76" width="34" height="6.5" rx="3.25"/><rect x="43" y="87" width="24" height="6.5" rx="3.25"/></g></g><g class="gi-orbit"><path d="M107 44.9L107.4 48.3L106.4 52L103.9 56.1L100.2 60.4L95.2 64.7L89.1 68.9L82.2 72.9L74.6 76.6L66.5 79.9L58.2 82.6L50 84.6L42.1 86L34.8 86.7L28.2 86.6L22.6 85.7L18.1 84.2L14.9 81.9L13 79.1" fill="none" stroke="url(#giRingGapplication)" stroke-width="3.4" stroke-linecap="round"/></g><g class="gi-badge b0" style="--bx:106.374px;--by:52.0368px;offset-path:path('M107 44.9L106.4 52L100.2 60.4L89.1 68.9L74.6 76.6L58.2 82.6L42.1 86L28.2 86.6L18.1 84.2L13 79.1L13.6 72L19.8 63.6L30.9 55.1L45.4 47.4L61.8 41.4L77.9 38L91.8 37.4L101.9 39.8L107 44.9')"><circle r="10" fill="#21b2ff" opacity=".22"/><circle r="7.5" fill="url(#giBadgeapplication)"/><path d="M-3.15 0.3l2.25 2.4l4.35 -4.65" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g class="gi-badge b1" style="--bx:20.1638px;--by:85.0443px;offset-path:path('M107 44.9L106.4 52L100.2 60.4L89.1 68.9L74.6 76.6L58.2 82.6L42.1 86L28.2 86.6L18.1 84.2L13 79.1L13.6 72L19.8 63.6L30.9 55.1L45.4 47.4L61.8 41.4L77.9 38L91.8 37.4L101.9 39.8L107 44.9')"><circle r="10" fill="#21b2ff" opacity=".22"/><circle r="7.5" fill="url(#giBadgeapplication)"/><path d="M-3.15 0.3l2.25 2.4l4.35 -4.65" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g class="gi-badge b2" style="--bx:65.8836px;--by:40.3281px;offset-path:path('M107 44.9L106.4 52L100.2 60.4L89.1 68.9L74.6 76.6L58.2 82.6L42.1 86L28.2 86.6L18.1 84.2L13 79.1L13.6 72L19.8 63.6L30.9 55.1L45.4 47.4L61.8 41.4L77.9 38L91.8 37.4L101.9 39.8L107 44.9')"><circle r="10" fill="#21b2ff" opacity=".22"/><circle r="7.5" fill="url(#giBadgeapplication)"/><path d="M-3.15 0.3l2.25 2.4l4.35 -4.65" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path class="gi-spark" d="M100 17Q100 22 105 22Q100 22 100 27Q100 22 95 22Q100 22 100 17Z" fill="#cdefff"/><path class="gi-spark s1" d="M18 86Q18 90 22 90Q18 90 18 94Q18 90 14 90Q18 90 18 86Z" fill="#cdefff"/><path class="gi-spark s2" d="M104 92.6Q104 96 107.4 96Q104 96 104 99.4Q104 96 100.6 96Q104 96 104 92.6Z" fill="#cdefff"/></svg>

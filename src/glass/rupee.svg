@@ -1,0 +1,35 @@
+<svg class="gi" viewBox="0 0 120 120" role="img" aria-label="Subsidy amount"><defs>
+  <linearGradient id="giBodyrupee" x1="0.12" y1="0.02" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#d6efff"/>
+    <stop offset="28%" stop-color="#8ed3fb"/>
+    <stop offset="62%" stop-color="#3ea9f0"/>
+    <stop offset="100%" stop-color="#1478c4"/>
+  </linearGradient>
+  <linearGradient id="giRimrupee" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".95"/>
+    <stop offset="42%" stop-color="#bfe6ff" stop-opacity=".45"/>
+    <stop offset="100%" stop-color="#0e6bb0" stop-opacity=".5"/>
+  </linearGradient>
+  <linearGradient id="giFacerupee" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".97"/>
+    <stop offset="100%" stop-color="#eaf7ff" stop-opacity=".76"/>
+  </linearGradient>
+  <linearGradient id="giRingGrupee" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#8fdcff"/><stop offset="50%" stop-color="#21b2ff"/><stop offset="100%" stop-color="#8fdcff"/>
+  </linearGradient>
+  <radialGradient id="giBadgerupee" cx="0.35" cy="0.3">
+    <stop offset="0%" stop-color="#7fd4ff"/><stop offset="100%" stop-color="#0f8ad6"/>
+  </radialGradient>
+  <radialGradient id="giGlowrupee">
+    <stop offset="0%" stop-color="#21b2ff" stop-opacity=".38"/>
+    <stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="giShadowrupee">
+    <stop offset="0%" stop-color="#0a4f80" stop-opacity=".34"/>
+    <stop offset="100%" stop-color="#0a4f80" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="giSoftrupee" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="4.2"/>
+  </filter>
+  <clipPath id="giCliprupee"><path d="M60 22a34 34 0 1 1 0 68 34 34 0 0 1 0-68z"/></clipPath>
+</defs><circle cx="60" cy="58" r="54" fill="url(#giGlowrupee)"/><ellipse class="gi-shadow" cx="60" cy="106" rx="30" ry="7" fill="url(#giShadowrupee)"/><g class="gi-orbit"><path d="M14.3 72.8L14.1 69.6L15.2 66.1L17.7 62.3L21.5 58.4L26.4 54.4L32.4 50.6L39.2 47L46.6 43.7L54.4 40.9L62.4 38.6L70.4 36.8L78 35.8L85.1 35.4L91.4 35.6L96.8 36.6L101 38.2L104 40.4L105.7 43.2" fill="none" stroke="url(#giRingGrupee)" stroke-width="3" stroke-linecap="round" opacity=".42"/></g><g class="gi-body"><path d="M60 22a34 34 0 1 1 0 68 34 34 0 0 1 0-68z" fill="url(#giBodyrupee)"/><g clip-path="url(#giCliprupee)"><ellipse class="gi-spec" cx="46" cy="36" rx="18" ry="12" fill="#ffffff" opacity=".5" filter="url(#giSoftrupee)"/></g><path d="M60 22a34 34 0 1 1 0 68 34 34 0 0 1 0-68z" fill="none" stroke="url(#giRimrupee)" stroke-width="2.2" stroke-linejoin="round"/><g fill="#0a5389" opacity=".26" transform="translate(0,2.2)"><path d="M48 40h24M48 50h24M66 40c0 9-7 10-16 10l17 20" stroke="#0a5389" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="url(#giFacerupee)"><path d="M48 40h24M48 50h24M66 40c0 9-7 10-16 10l17 20" stroke="url(#giFacerupee)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g class="gi-orbit"><path d="M105.7 43.2L105.9 46.4L104.8 49.9L102.3 53.7L98.5 57.6L93.6 61.6L87.6 65.4L80.8 69L73.4 72.3L65.6 75.1L57.6 77.4L49.6 79.2L42 80.2L34.9 80.6L28.6 80.4L23.2 79.4L19 77.8L16 75.6L14.3 72.8" fill="none" stroke="url(#giRingGrupee)" stroke-width="3.4" stroke-linecap="round"/></g><g class="gi-badge b0" style="--bx:104.8px;--by:49.9168px;offset-path:path('M105.7 43.2L104.8 49.9L98.5 57.6L87.6 65.4L73.4 72.3L57.6 77.4L42 80.2L28.6 80.4L19 77.8L14.3 72.8L15.2 66.1L21.5 58.4L32.4 50.6L46.6 43.7L62.4 38.6L78 35.8L91.4 35.6L101 38.2L105.7 43.2')"><circle r="10" fill="#21b2ff" opacity=".22"/><circle r="7.5" fill="url(#giBadgerupee)"/><path d="M-3.15 0.3l2.25 2.4l4.35 -4.65" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g class="gi-badge b1" style="--bx:20.9771px;--by:78.6779px;offset-path:path('M105.7 43.2L104.8 49.9L98.5 57.6L87.6 65.4L73.4 72.3L57.6 77.4L42 80.2L28.6 80.4L19 77.8L14.3 72.8L15.2 66.1L21.5 58.4L32.4 50.6L46.6 43.7L62.4 38.6L78 35.8L91.4 35.6L101 38.2L105.7 43.2')"><circle r="10" fill="#21b2ff" opacity=".22"/><circle r="7.5" fill="url(#giBadgerupee)"/><path d="M-3.15 0.3l2.25 2.4l4.35 -4.65" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g class="gi-badge b2" style="--bx:66.4425px;--by:37.6253px;offset-path:path('M105.7 43.2L104.8 49.9L98.5 57.6L87.6 65.4L73.4 72.3L57.6 77.4L42 80.2L28.6 80.4L19 77.8L14.3 72.8L15.2 66.1L21.5 58.4L32.4 50.6L46.6 43.7L62.4 38.6L78 35.8L91.4 35.6L101 38.2L105.7 43.2')"><circle r="10" fill="#21b2ff" opacity=".22"/><circle r="7.5" fill="url(#giBadgerupee)"/><path d="M-3.15 0.3l2.25 2.4l4.35 -4.65" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path class="gi-spark" d="M100 17Q100 22 105 22Q100 22 100 27Q100 22 95 22Q100 22 100 17Z" fill="#cdefff"/><path class="gi-spark s1" d="M18 86Q18 90 22 90Q18 90 18 94Q18 90 14 90Q18 90 18 86Z" fill="#cdefff"/><path class="gi-spark s2" d="M104 92.6Q104 96 107.4 96Q104 96 104 99.4Q104 96 100.6 96Q104 96 104 92.6Z" fill="#cdefff"/></svg>

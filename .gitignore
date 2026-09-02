@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+node_modules/
+# original camera/design files — keep these out of the deploy repo
+assets/raw/

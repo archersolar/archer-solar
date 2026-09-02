@@ -1,0 +1,118 @@
+<section class="section" id="calculator">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span>Will I Actually Save Money?</span>
+      <h2>See your real savings — right now</h2>
+      <p>Move the slider to match your average electricity bill and watch your 25-year savings update instantly.</p>
+    </div>
+
+    <div class="calc-shell calc-scope reveal">
+      <div class="calc-hero">
+        <div class="calc-hero-grid">
+          <div>
+            <div class="calc-hero-eyebrow">Your rooftop, your bill, your savings</div>
+            <h3>Based on your average electricity bill in Gujarat, here's what switching to Archer Solar could put back in your pocket.</h3>
+            <div class="calc-amount-label">You could save</div>
+            <div class="calc-amount" id="calcHeroAmount">₹0</div>
+            <div class="calc-amount-sub">over <b>25 years</b> with a rooftop solar system sized for your home*</div>
+            <div class="calc-controls">
+              <div class="row"><span>Your avg. monthly electricity bill</span><span id="calcHeroBillLabel">₹500</span></div>
+              <input type="range" aria-label="Average monthly electricity bill in rupees" id="calcHeroSlider" min="500" max="10000" step="100" value="500">
+            </div>
+          </div>
+          <div class="calc-bill-stack">
+            <div class="calc-bill-card before">
+              <div class="calc-bill-head">
+                <div><div class="tag">Sample · Gujarat DISCOM</div><div class="discom">Electricity Bill</div></div>
+                <span class="calc-bill-badge without">Without solar</span>
+              </div>
+              <div class="calc-bill-rows">
+                <div><span>Consumer no.</span><span>XXXXXXXXXX</span></div>
+                <div><span>Billing period</span><span>16 Jul – 15 Aug</span></div>
+                <div><span>Units consumed</span><span id="calcBillUnits">62 units</span></div>
+              </div>
+              <div class="calc-bill-total"><span class="lbl">Total payable</span><span class="amt without" id="calcBillBefore">₹500</span></div>
+              <div class="calc-bill-note">Illustrative sample, not an actual bill</div>
+            </div>
+            <div class="calc-bill-card after">
+              <div class="calc-bill-head">
+                <div><div class="tag">With Archer Solar</div><div class="discom">Electricity Bill</div></div>
+                <span class="calc-bill-badge with">After solar</span>
+              </div>
+              <div class="calc-bill-rows">
+                <div><span>Consumer no.</span><span>XXXXXXXXXX</span></div>
+                <div><span>Billing period</span><span>16 Jul – 15 Aug</span></div>
+                <div><span>Units billed</span><span id="calcBillUnits2">~0 units</span></div>
+              </div>
+              <div class="calc-bill-total"><span class="lbl">Total payable</span><span class="amt with" id="calcBillAfter">₹0</span></div>
+              <div class="calc-bill-note">Estimated, net-metering assumed</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-grid">
+        <div>
+          <div class="calc-card calc-panel">
+            <label for="calcPincode">Pin code</label>
+            <input class="calc-pin-input" id="calcPincode" maxlength="6" inputmode="numeric" value="380059" autocomplete="off">
+            <div class="calc-pin-city" id="calcCityHint">Ahmedabad</div>
+            <div class="calc-bill-field">
+              <div class="calc-bill-top">Avg electricity bill <span class="calc-info-dot" title="Your average monthly electricity bill before solar">i</span></div>
+              <div class="calc-scale-row"><span>Min. ₹500</span><span>Max ₹10,000</span></div>
+              <input type="range" aria-label="Average monthly electricity bill in rupees" id="calcBillSlider" min="500" max="10000" step="100" value="500">
+              <div class="calc-bill-pill" id="calcBillPill">₹500</div>
+            </div>
+          </div>
+          <div class="calc-trust">
+            <p class="l1">Take control of your electricity bill with <b>Archer Solar</b></p>
+            <p class="l2">Gujarat's Fast-Growing Solar Solutions Provider</p>
+            <div class="calc-trust-stats">
+              <div><div class="num">1+ MW</div><div class="lbl">Installed Year 1</div></div>
+              <div><div class="num">7+</div><div class="lbl">Branches</div></div>
+              <div><div class="num">9</div><div class="lbl">Cities served</div></div>
+              <div><div class="num">25+</div><div class="lbl">In-house experts</div></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="calc-card calc-rcard">
+            <h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="8" height="8" rx="1.5" stroke="var(--brand)" stroke-width="1.7"/><rect x="13" y="7" width="8" height="8" rx="1.5" stroke="var(--brand)" stroke-width="1.7"/><path d="M3 17h18" stroke="var(--brand)" stroke-width="1.7" stroke-linecap="round"/></svg>Required System Size</h3>
+            <div class="calc-two-col">
+              <div class="calc-stat-box"><div class="k">System Size</div><div class="v" id="calcSysSize">2.16 kW</div></div>
+              <div class="calc-stat-box"><div class="k">Roof Area</div><div class="v" id="calcRoofArea">128 sq. ft.</div></div>
+            </div>
+            <div class="calc-roof-note">Don't have the required roof area? Our consultants will guide you, <a href="#get-started">Get in touch</a></div>
+          </div>
+          <div class="calc-card calc-rcard">
+            <h3 style="justify-content:center;"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M12 3c-4 0-7 3-7 7 4 0 7-2 7-7zM12 9c4 0 7 3 7 7-4 0-7-2-7-7z" stroke="#16A34A" stroke-width="1.7" stroke-linejoin="round"/></svg>Your Solar Savings</h3>
+            <div class="calc-savings-hint">Your estimated savings with <b>Archer Solar</b></div>
+            <div class="calc-three-col">
+              <div><div class="lbl">Monthly*</div><div class="v" id="calcMonthlySave">₹2,895</div></div>
+              <div><div class="lbl">Yearly*</div><div class="v" id="calcYearlySave">₹34,736</div></div>
+              <div><div class="lbl">25-Year*</div><div class="v big" id="calcLifetimeSave">₹8,68,404</div></div>
+            </div>
+          </div>
+          <div class="calc-card calc-rcard">
+            <h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="#16A34A" stroke-width="1.7"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="#16A34A" stroke-width="1.7" stroke-linecap="round"/></svg>Your Solar Saves More Than Money</h3>
+            <div class="calc-env-grid">
+              <div class="calc-env-cell"><div class="v" id="calcCo2">2,540 Kg</div><div class="lbl">CO2 Mitigated</div></div>
+              <div class="calc-env-cell"><div class="v" id="calcTrees">85</div><div class="lbl">Trees Planted</div></div>
+              <div class="calc-env-cell"><div class="v" id="calcDistance">22,680 Kms</div><div class="lbl">Distance Offset</div></div>
+            </div>
+            <div class="calc-disclaimer">
+              <b>Disclaimer:</b>
+              <ol>
+                <li>Monthly, yearly and 25-year savings are estimated over a 25-year system life, assuming 1% annual panel degradation and 3% annual electricity tariff inflation.</li>
+                <li>The sample electricity bill is illustrative only. System size, roof area, and bill amounts can vary based on your city, panel/inverter type, available roof space, roof height, discom charges, mounting structure and after-sales plan. Final numbers are confirmed after a free site visit.</li>
+              </ol>
+            </div>
+          </div>
+          <a class="btn btn-primary btn-block" href="#get-started">Get Your Free Site Assessment →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ADVANTAGE COMPARISON ================= -->

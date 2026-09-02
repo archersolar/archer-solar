@@ -1,0 +1,35 @@
+<svg class="gi" viewBox="0 0 120 120" role="img" aria-label="Eligibility verified"><defs>
+  <linearGradient id="giBodyshield" x1="0.12" y1="0.02" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#d6efff"/>
+    <stop offset="28%" stop-color="#8ed3fb"/>
+    <stop offset="62%" stop-color="#3ea9f0"/>
+    <stop offset="100%" stop-color="#1478c4"/>
+  </linearGradient>
+  <linearGradient id="giRimshield" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".95"/>
+    <stop offset="42%" stop-color="#bfe6ff" stop-opacity=".45"/>
+    <stop offset="100%" stop-color="#0e6bb0" stop-opacity=".5"/>
+  </linearGradient>
+  <linearGradient id="giFaceshield" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".97"/>
+    <stop offset="100%" stop-color="#eaf7ff" stop-opacity=".76"/>
+  </linearGradient>
+  <linearGradient id="giRingGshield" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#8fdcff"/><stop offset="50%" stop-color="#21b2ff"/><stop offset="100%" stop-color="#8fdcff"/>
+  </linearGradient>
+  <radialGradient id="giBadgeshield" cx="0.35" cy="0.3">
+    <stop offset="0%" stop-color="#7fd4ff"/><stop offset="100%" stop-color="#0f8ad6"/>
+  </radialGradient>
+  <radialGradient id="giGlowshield">
+    <stop offset="0%" stop-color="#21b2ff" stop-opacity=".38"/>
+    <stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="giShadowshield">
+    <stop offset="0%" stop-color="#0a4f80" stop-opacity=".34"/>
+    <stop offset="100%" stop-color="#0a4f80" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="giSoftshield" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="4.2"/>
+  </filter>
+  <clipPath id="giClipshield"><path d="M60 16 98 29v29c0 24-17 37-38 45-21-8-38-21-38-45V29z"/></clipPath>
+</defs><circle cx="60" cy="58" r="54" fill="url(#giGlowshield)"/><ellipse class="gi-shadow" cx="60" cy="106" rx="30" ry="7" fill="url(#giShadowshield)"/><g class="gi-orbit"><path d="M12.4 77.5L12.2 74.2L13.4 70.7L16 66.8L20 62.8L25.2 58.8L31.4 54.9L38.5 51.2L46.3 47.8L54.4 44.9L62.8 42.5L71 40.6L79 39.4L86.3 39L92.9 39.2L98.4 40.1L102.8 41.6L105.9 43.8L107.6 46.5" fill="none" stroke="url(#giRingGshield)" stroke-width="3" stroke-linecap="round" opacity=".42"/></g><g class="gi-body"><path d="M60 16 98 29v29c0 24-17 37-38 45-21-8-38-21-38-45V29z" fill="url(#giBodyshield)"/><g clip-path="url(#giClipshield)"><ellipse class="gi-spec" cx="44" cy="32" rx="19" ry="13" fill="#ffffff" opacity=".5" filter="url(#giSoftshield)"/></g><path d="M60 16 98 29v29c0 24-17 37-38 45-21-8-38-21-38-45V29z" fill="none" stroke="url(#giRimshield)" stroke-width="2.2" stroke-linejoin="round"/><g fill="#0a5389" opacity=".26" transform="translate(0,2.2)"><path d="M45 60l11 11 21-22" stroke="#0a5389" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="url(#giFaceshield)"><path d="M45 60l11 11 21-22" stroke="url(#giFaceshield)" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g class="gi-orbit"><path d="M107.6 46.5L107.8 49.8L106.6 53.3L104 57.2L100 61.2L94.8 65.2L88.6 69.1L81.5 72.8L73.7 76.2L65.6 79.1L57.2 81.5L49 83.4L41 84.6L33.7 85L27.1 84.8L21.6 83.9L17.2 82.4L14.1 80.2L12.4 77.5" fill="none" stroke="url(#giRingGshield)" stroke-width="3.4" stroke-linecap="round"/></g><g class="gi-badge b0" style="--bx:106.587px;--by:53.336px;offset-path:path('M107.6 46.5L106.6 53.3L100 61.2L88.6 69.1L73.7 76.2L57.2 81.5L41 84.6L27.1 84.8L17.2 82.4L12.4 77.5L13.4 70.7L20 62.8L31.4 54.9L46.3 47.8L62.8 42.5L79 39.4L92.9 39.2L102.8 41.6L107.6 46.5')"><circle r="10" fill="#21b2ff" opacity=".22"/><circle r="7.5" fill="url(#giBadgeshield)"/><path d="M-3.15 0.3l2.25 2.4l4.35 -4.65" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g class="gi-badge b1" style="--bx:19.2532px;--by:83.238px;offset-path:path('M107.6 46.5L106.6 53.3L100 61.2L88.6 69.1L73.7 76.2L57.2 81.5L41 84.6L27.1 84.8L17.2 82.4L12.4 77.5L13.4 70.7L20 62.8L31.4 54.9L46.3 47.8L62.8 42.5L79 39.4L92.9 39.2L102.8 41.6L107.6 46.5')"><circle r="10" fill="#21b2ff" opacity=".22"/><circle r="7.5" fill="url(#giBadgeshield)"/><path d="M-3.15 0.3l2.25 2.4l4.35 -4.65" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g class="gi-badge b2" style="--bx:66.9348px;--by:41.4653px;offset-path:path('M107.6 46.5L106.6 53.3L100 61.2L88.6 69.1L73.7 76.2L57.2 81.5L41 84.6L27.1 84.8L17.2 82.4L12.4 77.5L13.4 70.7L20 62.8L31.4 54.9L46.3 47.8L62.8 42.5L79 39.4L92.9 39.2L102.8 41.6L107.6 46.5')"><circle r="10" fill="#21b2ff" opacity=".22"/><circle r="7.5" fill="url(#giBadgeshield)"/><path d="M-3.15 0.3l2.25 2.4l4.35 -4.65" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path class="gi-spark" d="M100 17Q100 22 105 22Q100 22 100 27Q100 22 95 22Q100 22 100 17Z" fill="#cdefff"/><path class="gi-spark s1" d="M18 86Q18 90 22 90Q18 90 18 94Q18 90 14 90Q18 90 18 86Z" fill="#cdefff"/><path class="gi-spark s2" d="M104 92.6Q104 96 107.4 96Q104 96 104 99.4Q104 96 100.6 96Q104 96 104 92.6Z" fill="#cdefff"/></svg>

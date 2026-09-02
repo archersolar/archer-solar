@@ -1,0 +1,52 @@
+<svg class="scene" viewBox="18 40 404 324" role="img" aria-label="Isometric scene: Archer Solar's offices across Gujarat as illuminated nodes linked by energy lines to the Lunawada hub"><defs>
+  <linearGradient id="faceT" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#256d9f"/><stop offset="100%" stop-color="#164e79"/>
+  </linearGradient>
+  <linearGradient id="faceR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#164e79"/><stop offset="100%" stop-color="#0d3455"/>
+  </linearGradient>
+  <linearGradient id="faceL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0d3455"/><stop offset="100%" stop-color="#082238"/>
+  </linearGradient>
+  <linearGradient id="plinthT" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#1d5f8f"/><stop offset="100%" stop-color="#123f63"/>
+  </linearGradient>
+  <linearGradient id="plinthR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#123f63"/><stop offset="100%" stop-color="#0a2b45"/>
+  </linearGradient>
+  <linearGradient id="plinthL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0a2b45"/><stop offset="100%" stop-color="#061c30"/>
+  </linearGradient>
+  <linearGradient id="barGrad" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0%" stop-color="#0c93e0"/><stop offset="100%" stop-color="#8fdcff"/>
+  </linearGradient>
+  <linearGradient id="pvGlass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#2f7fbe"/><stop offset="48%" stop-color="#14456d"/><stop offset="100%" stop-color="#0a2c48"/>
+  </linearGradient>
+  <linearGradient id="pvSheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#cdefff" stop-opacity=".72"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="sunFar"><stop offset="0%" stop-color="#21b2ff" stop-opacity=".42"/><stop offset="55%" stop-color="#21b2ff" stop-opacity=".1"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sunNear"><stop offset="0%" stop-color="#8fdcff" stop-opacity=".55"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sunCore"><stop offset="0%" stop-color="#fff"/><stop offset="42%" stop-color="#8fdcff"/><stop offset="100%" stop-color="#21b2ff"/></radialGradient>
+  <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#8fdcff" stop-opacity=".5"/><stop offset="65%" stop-color="#21b2ff" stop-opacity=".14"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="scFlowGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#21b2ff" stop-opacity="0"/><stop offset="50%" stop-color="#dff4ff"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="groundGlow"><stop offset="0%" stop-color="#21b2ff" stop-opacity=".34"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vignette" cx="50%" cy="34%" r="76%">
+    <stop offset="0%" stop-color="#1385cd" stop-opacity=".55"/><stop offset="100%" stop-color="#07456b" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="scGlowSoft" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <mask id="floorFade">
+    <rect x="0" y="0" width="440" height="372" fill="url(#floorFadeGrad)"/>
+  </mask>
+  <radialGradient id="floorFadeGrad" cx="50%" cy="60%" r="55%">
+    <stop offset="0%" stop-color="#fff"/><stop offset="70%" stop-color="#fff" stop-opacity=".35"/><stop offset="100%" stop-color="#000"/>
+  </radialGradient>
+  
+</defs><rect x="18" y="40" width="404" height="324" fill="url(#vignette)"/><g class="sc-floor-strong" mask="url(#floorFade)" transform="translate(220,250) matrix(1,0.5,-1,0.5,0,0)"><path d="M-200 -210V210M-210 -200H210M-180 -210V210M-210 -180H210M-160 -210V210M-210 -160H210M-140 -210V210M-210 -140H210M-120 -210V210M-210 -120H210M-100 -210V210M-210 -100H210M-80 -210V210M-210 -80H210M-60 -210V210M-210 -60H210M-40 -210V210M-210 -40H210M-20 -210V210M-210 -20H210M0 -210V210M-210 0H210M20 -210V210M-210 20H210M40 -210V210M-210 40H210M60 -210V210M-210 60H210M80 -210V210M-210 80H210M100 -210V210M-210 100H210M120 -210V210M-210 120H210M140 -210V210M-210 140H210M160 -210V210M-210 160H210M180 -210V210M-210 180H210M200 -210V210M-210 200H210" stroke="#21b2ff" stroke-width="0.5" opacity="0.14" fill="none" vector-effect="non-scaling-stroke"/></g><circle cx="220" cy="190" r="150" fill="url(#sunFar)" opacity=".4"/><path class="sc-track" d="M220 236 L96 176"/><path class="sc-track" d="M220 236 L338 158"/><path class="sc-track" d="M220 236 L104 288"/><path class="sc-track" d="M220 236 L350 292"/><path class="sc-track" d="M220 236 L218 128"/><path class="sc-flow" d="M220 236 L96 176" stroke-dasharray="12 200" style="--sc-dash:-210px"/><path class="sc-flow f2" d="M220 236 L338 158" stroke-dasharray="12 200" style="--sc-dash:-210px"/><path class="sc-flow f3" d="M220 236 L104 288" stroke-dasharray="12 200" style="--sc-dash:-210px"/><path class="sc-flow" d="M220 236 L350 292" stroke-dasharray="12 200" style="--sc-dash:-210px"/><path class="sc-flow f2" d="M220 236 L218 128" stroke-dasharray="12 200" style="--sc-dash:-210px"/><ellipse class="sc-shadow" cx="96" cy="191" rx="26.4" ry="8.448" fill="url(#groundGlow)"/><g class="sc-float "><polygon points="80,156 96,164 96,136 80,128" fill="url(#faceL)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="112,156 96,164 96,136 112,128" fill="url(#faceR)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="96,120 112,128 96,136 80,128" fill="url(#faceT)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><path d="M96 136L112 128M96 136L80 128" stroke="#8fdcff" stroke-width="1.1" opacity=".5" fill="none" stroke-linecap="round"/><circle cx="96" cy="140" r="3" fill="#8fdcff"/></g><text class="sc-label" x="96" y="202" text-anchor="middle" style="font-size:11px">Ahmedabad</text><ellipse class="sc-shadow d1" cx="338" cy="173" rx="26.4" ry="8.448" fill="url(#groundGlow)"/><g class="sc-float d1"><polygon points="322,142 338,150 338,126 322,118" fill="url(#faceL)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="354,142 338,150 338,126 354,118" fill="url(#faceR)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="338,110 354,118 338,126 322,118" fill="url(#faceT)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><path d="M338 126L354 118M338 126L322 118" stroke="#8fdcff" stroke-width="1.1" opacity=".5" fill="none" stroke-linecap="round"/><circle cx="338" cy="126" r="3" fill="#8fdcff"/></g><text class="sc-label" x="338" y="184" text-anchor="middle" style="font-size:11px">Gandhinagar</text><ellipse class="sc-shadow d2" cx="104" cy="303" rx="26.4" ry="8.448" fill="url(#groundGlow)"/><g class="sc-float d2"><polygon points="88,270 104,278 104,252 88,244" fill="url(#faceL)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="120,270 104,278 104,252 120,244" fill="url(#faceR)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="104,236 120,244 104,252 88,244" fill="url(#faceT)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><path d="M104 252L120 244M104 252L88 244" stroke="#8fdcff" stroke-width="1.1" opacity=".5" fill="none" stroke-linecap="round"/><circle cx="104" cy="254" r="3" fill="#8fdcff"/></g><text class="sc-label" x="104" y="314" text-anchor="middle" style="font-size:11px">Vadodara</text><ellipse class="sc-shadow d1" cx="350" cy="307" rx="26.4" ry="8.448" fill="url(#groundGlow)"/><g class="sc-float d1"><polygon points="334,276 350,284 350,260 334,252" fill="url(#faceL)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="366,276 350,284 350,260 366,252" fill="url(#faceR)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="350,244 366,252 350,260 334,252" fill="url(#faceT)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><path d="M350 260L366 252M350 260L334 252" stroke="#8fdcff" stroke-width="1.1" opacity=".5" fill="none" stroke-linecap="round"/><circle cx="350" cy="260" r="3" fill="#8fdcff"/></g><text class="sc-label" x="350" y="318" text-anchor="middle" style="font-size:11px">Godhra</text><ellipse class="sc-shadow d2" cx="218" cy="143" rx="26.4" ry="8.448" fill="url(#groundGlow)"/><g class="sc-float d2"><polygon points="202,116 218,124 218,104 202,96" fill="url(#faceL)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="234,116 218,124 218,104 234,96" fill="url(#faceR)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="218,88 234,96 218,104 202,96" fill="url(#faceT)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><path d="M218 104L234 96M218 104L202 96" stroke="#8fdcff" stroke-width="1.1" opacity=".5" fill="none" stroke-linecap="round"/><circle cx="218" cy="100" r="3" fill="#8fdcff"/></g><text class="sc-label" x="218" y="154" text-anchor="middle" style="font-size:11px">Anand</text><circle cx="220" cy="236" r="30" fill="#21b2ff" opacity=".14"/><circle class="sc-ring" cx="220" cy="236" r="20" fill="none" stroke="#8fdcff" stroke-width="1"/><circle class="sc-ring r2" cx="220" cy="236" r="20" fill="none" stroke="#8fdcff" stroke-width="1"/><polygon points="200,212 220,222 220,188 200,178" fill="url(#faceL)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="240,212 220,222 220,188 240,178" fill="url(#faceR)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="220,168 240,178 220,188 200,178" fill="url(#faceT)" stroke="rgba(143,217,255,.20)" stroke-width="0.8" stroke-linejoin="round"/><path d="M220 188L240 178M220 188L200 178" stroke="#8fdcff" stroke-width="1.1" opacity=".5" fill="none" stroke-linecap="round"/><circle cx="220" cy="192" r="4" fill="#8fdcff"/><text class="sc-label" x="220" y="260" text-anchor="middle" style="font-size:11.5px;fill:#8fdcff">Lunawada</text></svg>

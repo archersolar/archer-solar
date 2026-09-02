@@ -1,0 +1,52 @@
+<svg class="scene" viewBox="18 134 404 196" role="img" aria-label="Isometric scene: three platforms — you refer someone, Archer Solar designs and installs, and a referral reward comes back to you"><defs>
+  <linearGradient id="faceT" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#256d9f"/><stop offset="100%" stop-color="#164e79"/>
+  </linearGradient>
+  <linearGradient id="faceR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#164e79"/><stop offset="100%" stop-color="#0d3455"/>
+  </linearGradient>
+  <linearGradient id="faceL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0d3455"/><stop offset="100%" stop-color="#082238"/>
+  </linearGradient>
+  <linearGradient id="plinthT" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#1d5f8f"/><stop offset="100%" stop-color="#123f63"/>
+  </linearGradient>
+  <linearGradient id="plinthR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#123f63"/><stop offset="100%" stop-color="#0a2b45"/>
+  </linearGradient>
+  <linearGradient id="plinthL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0a2b45"/><stop offset="100%" stop-color="#061c30"/>
+  </linearGradient>
+  <linearGradient id="barGrad" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0%" stop-color="#0c93e0"/><stop offset="100%" stop-color="#8fdcff"/>
+  </linearGradient>
+  <linearGradient id="pvGlass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#2f7fbe"/><stop offset="48%" stop-color="#14456d"/><stop offset="100%" stop-color="#0a2c48"/>
+  </linearGradient>
+  <linearGradient id="pvSheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#cdefff" stop-opacity=".72"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="sunFar"><stop offset="0%" stop-color="#21b2ff" stop-opacity=".42"/><stop offset="55%" stop-color="#21b2ff" stop-opacity=".1"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sunNear"><stop offset="0%" stop-color="#8fdcff" stop-opacity=".55"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sunCore"><stop offset="0%" stop-color="#fff"/><stop offset="42%" stop-color="#8fdcff"/><stop offset="100%" stop-color="#21b2ff"/></radialGradient>
+  <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#8fdcff" stop-opacity=".5"/><stop offset="65%" stop-color="#21b2ff" stop-opacity=".14"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="scFlowGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#21b2ff" stop-opacity="0"/><stop offset="50%" stop-color="#dff4ff"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="groundGlow"><stop offset="0%" stop-color="#21b2ff" stop-opacity=".34"/><stop offset="100%" stop-color="#21b2ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vignette" cx="50%" cy="34%" r="76%">
+    <stop offset="0%" stop-color="#1385cd" stop-opacity=".55"/><stop offset="100%" stop-color="#07456b" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="scGlowSoft" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <mask id="floorFade">
+    <rect x="0" y="0" width="440" height="372" fill="url(#floorFadeGrad)"/>
+  </mask>
+  <radialGradient id="floorFadeGrad" cx="50%" cy="60%" r="55%">
+    <stop offset="0%" stop-color="#fff"/><stop offset="70%" stop-color="#fff" stop-opacity=".35"/><stop offset="100%" stop-color="#000"/>
+  </radialGradient>
+  
+</defs><rect x="18" y="134" width="404" height="196" fill="url(#vignette)"/><g class="" mask="url(#floorFade)" transform="translate(220,292) matrix(1,0.5,-1,0.5,0,0)"><path d="M-190 -200V200M-200 -190H200M-171 -200V200M-200 -171H200M-152 -200V200M-200 -152H200M-133 -200V200M-200 -133H200M-114 -200V200M-200 -114H200M-95 -200V200M-200 -95H200M-76 -200V200M-200 -76H200M-57 -200V200M-200 -57H200M-38 -200V200M-200 -38H200M-19 -200V200M-200 -19H200M0 -200V200M-200 0H200M19 -200V200M-200 19H200M38 -200V200M-200 38H200M57 -200V200M-200 57H200M76 -200V200M-200 76H200M95 -200V200M-200 95H200M114 -200V200M-200 114H200M133 -200V200M-200 133H200M152 -200V200M-200 152H200M171 -200V200M-200 171H200M190 -200V200M-200 190H200" stroke="#21b2ff" stroke-width="0.5" opacity="0.14" fill="none" vector-effect="non-scaling-stroke"/></g><ellipse class="sc-shadow" cx="88" cy="247" rx="60" ry="19.2" fill="url(#groundGlow)"/><polygon points="38,243 88,268 88,246 38,221" fill="url(#plinthL)" stroke="rgba(143,217,255,.26)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="138,243 88,268 88,246 138,221" fill="url(#plinthR)" stroke="rgba(143,217,255,.26)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="88,196 138,221 88,246 38,221" fill="url(#plinthT)" stroke="rgba(143,217,255,.26)" stroke-width="0.8" stroke-linejoin="round"/><path d="M88 246L138 221M88 246L38 221" stroke="#8fdcff" stroke-width="1.1" opacity=".5" fill="none" stroke-linecap="round"/><g transform="translate(88,195)"><g class="sc-float " stroke="#8fdcff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -13a6 6 0 1 1 0 12 6 6 0 0 1 0-12M-11 16v-5a11 11 0 0 1 22 0v5"/></g></g><text class="sc-label" x="88" y="266" text-anchor="middle">You refer</text><text class="sc-sublabel" x="88" y="280" text-anchor="middle">ONE INTRO</text><ellipse class="sc-shadow d1" cx="220" cy="269" rx="60" ry="19.2" fill="url(#groundGlow)"/><polygon points="170,265 220,290 220,268 170,243" fill="url(#plinthL)" stroke="rgba(143,217,255,.26)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="270,265 220,290 220,268 270,243" fill="url(#plinthR)" stroke="rgba(143,217,255,.26)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="220,218 270,243 220,268 170,243" fill="url(#plinthT)" stroke="rgba(143,217,255,.26)" stroke-width="0.8" stroke-linejoin="round"/><path d="M220 268L270 243M220 268L170 243" stroke="#8fdcff" stroke-width="1.1" opacity=".5" fill="none" stroke-linecap="round"/><g transform="translate(220,217)"><g class="sc-float d1" stroke="#8fdcff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-13 11V-2l13-10 13 10v13z"/></g></g><text class="sc-label" x="220" y="288" text-anchor="middle">We deliver</text><text class="sc-sublabel" x="220" y="302" text-anchor="middle">DESIGN + INSTALL</text><ellipse class="sc-shadow d2" cx="352" cy="247" rx="60" ry="19.2" fill="url(#groundGlow)"/><polygon points="302,243 352,268 352,246 302,221" fill="url(#plinthL)" stroke="rgba(143,217,255,.26)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="402,243 352,268 352,246 402,221" fill="url(#plinthR)" stroke="rgba(143,217,255,.26)" stroke-width="0.8" stroke-linejoin="round"/><polygon points="352,196 402,221 352,246 302,221" fill="url(#plinthT)" stroke="rgba(143,217,255,.26)" stroke-width="0.8" stroke-linejoin="round"/><path d="M352 246L402 221M352 246L302 221" stroke="#8fdcff" stroke-width="1.1" opacity=".5" fill="none" stroke-linecap="round"/><g transform="translate(352,195)"><g class="sc-float d2" stroke="#8fdcff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -14a14 14 0 1 1 0 28 14 14 0 0 1 0-28M0 -8v16M5 -4c0-2.2-2.2-3.6-5-3.6s-5 1.4-5 3.6 2.2 3 5 3.8 5 1.6 5 3.8-2.2 3.6-5 3.6-5-1.4-5-3.6"/></g></g><text class="sc-label" x="352" y="266" text-anchor="middle">You earn</text><text class="sc-sublabel" x="352" y="280" text-anchor="middle">REFERRAL REWARD</text><path class="sc-track" d="M126 214 Q176 202 194 226"/><path class="sc-flow" d="M126 214 Q176 202 194 226" stroke-dasharray="13 87" style="--sc-dash:-100px"/><path class="sc-flow f2" d="M126 214 Q176 202 194 226" stroke-dasharray="13 87" style="--sc-dash:-100px"/><path class="sc-flow f3" d="M126 214 Q176 202 194 226" stroke-dasharray="13 87" style="--sc-dash:-100px"/><path class="sc-track" d="M250 226 Q288 202 316 214"/><path class="sc-flow f2" d="M250 226 Q288 202 316 214" stroke-dasharray="13 87" style="--sc-dash:-100px"/><path class="sc-flow f2 f2" d="M250 226 Q288 202 316 214" stroke-dasharray="13 87" style="--sc-dash:-100px"/><path class="sc-flow f3 f2" d="M250 226 Q288 202 316 214" stroke-dasharray="13 87" style="--sc-dash:-100px"/></svg>
