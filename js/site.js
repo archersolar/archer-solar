@@ -218,6 +218,15 @@
       showFormError(form, null);
 
       sendLead(form).then(function(){
+        /* GA4 conversion. Fires only after Web3Forms confirms delivery, so a
+           failed send never counts as a lead. Guarded because the tag may be
+           blocked by an ad blocker. */
+        if(window.gtag){
+          gtag('event', 'generate_lead', {
+            form_location: window.location.pathname,
+            form_id: form.id || form.getAttribute("data-lead-success") || "unknown"
+          });
+        }
         var wrap = form.closest("[data-form-wrap]") || form.parentElement;
         wrap.style.display = "none";
         if(success){

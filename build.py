@@ -36,6 +36,14 @@ TPL = """<!doctype html>
 <link rel="stylesheet" href="css/editorial.css">
 <link rel="stylesheet" href="css/interactive.css">
 <link rel="stylesheet" href="css/polish.css">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5VYJRCWKK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-L5VYJRCWKK');
+</script>
 {extra_head}
 </head>
 <body{body_attr}>
