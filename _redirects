@@ -1,0 +1,8 @@
+# Restore URLs from the pre-migration site.
+# These four ranked in Google's top 5 and returned 404 after the rebuild.
+# 301 = permanent, so ranking signals transfer to the new page.
+
+/contactus          /contact-us.html    301
+/aboutus            /about-us.html      301
+/solarforhome       /homes.html         301
+/solarforbusiness   /commercial.html    301
