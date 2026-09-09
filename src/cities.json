@@ -15,7 +15,13 @@
       "Maninagar & Naranpura",
       "Shela & Shilaj",
       "Sanand"
-    ]
+    ],
+    "postal": {
+      "streetAddress": "408 Shilp One, Khyati Circle, Thaltej–Shilaj Road, Thaltej",
+      "addressLocality": "Ahmedabad",
+      "postalCode": "380059",
+      "gbp": "https://share.google/S9Jw3k011DOLbWLvv"
+    }
   },
   "vadodara": {
     "city": "Vadodara",
@@ -33,7 +39,12 @@
       "Karelibaug",
       "Waghodia Road",
       "Nizampura"
-    ]
+    ],
+    "postal": {
+      "streetAddress": "316, Third Floor, Red Coral Complex, Airport Harni Road, Near GADA Circle",
+      "addressLocality": "Vadodara",
+      "postalCode": ""
+    }
   },
   "gandhinagar": {
     "city": "Gandhinagar",
@@ -51,7 +62,12 @@
       "Pethapur",
       "Sectors 1–30",
       "Chiloda"
-    ]
+    ],
+    "postal": {
+      "streetAddress": "Pandit Dindayal Upadhyay Marg, Kudasan",
+      "addressLocality": "Gandhinagar",
+      "postalCode": "382419"
+    }
   },
   "anand": {
     "city": "Anand",
@@ -89,6 +105,12 @@
       "Santrampur",
       "Limkheda",
       "Devgadh Baria & Morva Hadaf"
-    ]
+    ],
+    "postal": {
+      "streetAddress": "S/4 Trimurti Complex, Gayatri Chokdi, Vavadi, Bujarg Village",
+      "addressLocality": "Godhra",
+      "postalCode": "389001",
+      "gbp": "https://share.google/yT8ZZnTDKOg4bHKK6"
+    }
   }
 }

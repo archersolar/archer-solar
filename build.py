@@ -154,6 +154,53 @@ def build_one(path: pathlib.Path):
     return slug, len(html)
 
 
+def city_schema(slug, c, page_slug):
+    """LocalBusiness JSON-LD for cities with a real office; Service for the rest.
+
+    Only genuine staffed offices get LocalBusiness — marking up a location that
+    does not exist is a manual-action risk, not a shortcut.
+    """
+    import json as _json
+    url = f"https://archersolar.in/{page_slug}.html"
+    postal = c.get("postal")
+    if not postal:
+        node = {
+            "@context": "https://schema.org", "@type": "Service",
+            "serviceType": "Rooftop solar installation",
+            "provider": {"@type": "Organization", "name": "Archer Solar",
+                         "url": "https://archersolar.in/"},
+            "areaServed": {"@type": "City", "name": c["city"]},
+            "url": url,
+        }
+        return '<script type="application/ld+json">' + _json.dumps(node, ensure_ascii=False) + "</script>"
+    addr = {"@type": "PostalAddress",
+            "streetAddress": postal["streetAddress"],
+            "addressLocality": postal["addressLocality"],
+            "addressRegion": "Gujarat", "addressCountry": "IN"}
+    if postal.get("postalCode"):
+        addr["postalCode"] = postal["postalCode"]
+    node = {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "@id": url + "#localbusiness",
+        "name": "Archer Solar",
+        "legalName": "Archer Renewable Private Limited",
+        "url": url,
+        "telephone": "+91-80000-41003",
+        "address": addr,
+        "openingHoursSpecification": [{
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+            "opens": "10:00", "closes": "19:00"}],
+        "areaServed": [{"@type": "Place", "name": a} for a in c.get("areas", [])],
+        "parentOrganization": {"@type": "Organization", "name": "Archer Solar",
+                               "url": "https://archersolar.in/"},
+    }
+    if postal.get("gbp"):
+        node["sameAs"] = [postal["gbp"]]
+    return '<script type="application/ld+json">' + _json.dumps(node, ensure_ascii=False) + "</script>"
+
+
 CITY_TEMPLATE = ROOT/"src/city-template.html"
 CITIES_DATA   = ROOT/"src/cities.json"
 
@@ -189,7 +236,7 @@ def build_cities(only=None):
         html = TPL.format(
             title=c["title"], description=desc, slug=page_slug, fonts=FONTS,
             canonical=canonical_for(page_slug),
-            extra_head="", body_attr="", header=HEADER, main=body.strip(),
+            extra_head=city_schema(slug, c, page_slug), body_attr="", header=HEADER, main=body.strip(),
             footer=FOOTER, extra_js="",
         )
         html = link_photos(uniquify_icon_ids(html))
