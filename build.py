@@ -187,6 +187,8 @@ def city_schema(slug, c, page_slug):
         "legalName": "Archer Renewable Private Limited",
         "url": url,
         "telephone": "+91-80000-41003",
+        "image": "https://archersolar.in/assets/logo-archer-solar.png",
+        "priceRange": "₹₹",
         "address": addr,
         "openingHoursSpecification": [{
             "@type": "OpeningHoursSpecification",
