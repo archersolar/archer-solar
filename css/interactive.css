@@ -156,7 +156,7 @@
 .tool-card p{font-size:14.2px;line-height:1.66;color:var(--ink-soft);margin:0 0 14px;}
 .tool-card ul{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-direction:column;gap:9px;}
 .tool-card li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink);}
-.tool-card li svg{flex:0 0 auto;margin-top:3px;color:var(--green);}
+.tool-card li svg{flex:0 0 16px;width:16px;height:16px;margin-top:3px;color:var(--green);}
 .on-dark .tool-card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.2);}
 .on-dark .tool-card .v{color:#fff;} .on-dark .tool-card p{color:rgba(255,255,255,.76);}
 .on-dark .tool-card li{color:rgba(255,255,255,.88);}

@@ -36,7 +36,7 @@ extra_js: <script src="js/gujarat-map.js"></script>
           <span class="lc-badge">No Cost</span>
         </div>
         <p class="sub">Our solar expert will call you within 24 hours — no pressure, honest advice only.</p>
-        <form id="heroForm" novalidate>
+        <form id="heroForm" data-lead-success="heroSuccess" novalidate>
           <div class="field">
             <label class="sr-only" for="heroName">Full Name</label>
             <input type="text" id="heroName" placeholder="Full Name" required>
@@ -51,8 +51,8 @@ extra_js: <script src="js/gujarat-map.js"></script>
           </div>
           <div class="field">
             <div class="bill-group-label">Monthly Electricity Bill <span class="info-dot" title="Your average monthly electricity bill before solar" style="width:14px;height:14px;border-radius:50%;border:1px solid var(--ink-faint);color:var(--ink-faint);font-size:10px;line-height:12px;text-align:center;font-weight:600;display:inline-flex;align-items:center;justify-content:center;">i</span></div>
-            <input type="hidden" id="heroBill" required>
-            <div class="bill-options" id="heroBillOptions">
+            <input type="hidden" id="heroBill" data-label="Monthly Electricity Bill" required>
+            <div class="bill-options" id="heroBillOptions" data-pill-target="heroBill">
               <button type="button" class="bill-opt">Less than ₹1500</button>
               <button type="button" class="bill-opt">₹1500 – ₹2500</button>
               <button type="button" class="bill-opt">₹2500 – ₹4000</button>

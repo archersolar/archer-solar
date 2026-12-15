@@ -363,40 +363,49 @@ document.addEventListener('click', function(e){
       </div>
 
       <div class="lead-card reveal">
-        <div id="ctFormWrap" data-form-wrap>
-          <div class="lc-head"><h3>Send Us a Message</h3></div>
-          <p class="sub">We'll come back to you with real answers, not a brochure.</p>
-          <form id="ctForm" data-lead-success="ctSuccess" novalidate>
-            <div class="field"><label class="sr-only" for="tName">Name</label><input type="text" id="tName" placeholder="Your name" required></div>
-            <div class="field-row">
-              <div class="field"><label class="sr-only" for="tPhone">Phone</label><input type="tel" id="tPhone" placeholder="Phone number" required></div>
-              <div class="field"><label class="sr-only" for="tEmail">Email</label><input type="email" id="tEmail" placeholder="Email (optional)"></div>
-            </div>
-            <div class="field"><label class="sr-only" for="tCity">City</label><input type="text" id="tCity" placeholder="City" required></div>
-            <div class="field">
-              <label for="tTopic">What's this about?</label>
-              <select id="tTopic" required>
-                <option value="">Select a topic</option>
-                <option>Home / residential solar</option>
-                <option>Commercial or industrial solar</option>
-                <option>Housing society solar</option>
-                <option>Off-grid / battery system</option>
-                <option>PM Surya Ghar subsidy</option>
-                <option>Partnership enquiry</option>
-                <option>Service or maintenance</option>
-                <option>Something else</option>
-              </select>
-            </div>
-            <div class="field"><label class="sr-only" for="tMsg">Message</label><textarea id="tMsg" placeholder="Tell us a bit about your property and what you're looking for" required></textarea></div>
-            <button type="submit" class="btn btn-primary btn-block" style="margin-top:4px;">Send Message →</button>
-            <p class="form-legal">By submitting, you agree to be contacted by Archer Solar about your enquiry.</p>
-          </form>
+      <div id="ctFormWrap" data-form-wrap>
+        <div class="lc-head">
+          <h3>Get Your Free Site Assessment</h3>
+          <span class="lc-badge">No Cost</span>
         </div>
-        <div class="form-success" id="ctSuccess">
-          <div class="tickmark"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h3>Message sent — thank you.</h3>
-          <p>Our team will get back to you shortly. For anything urgent, call <a href="tel:18002037191" style="color:var(--brand-2);font-weight:700;">1800 203 7191</a>.</p>
-        </div>
+        <p class="sub">Our solar expert will call you within 24 hours — no pressure, honest advice only.</p>
+        <form id="ctForm" data-lead-success="ctSuccess" novalidate>
+          <div class="field">
+            <label class="sr-only" for="ctName">Full Name</label>
+            <input type="text" id="ctName" placeholder="Full Name" required>
+          </div>
+          <div class="field">
+            <label class="sr-only" for="ctPhone">WhatsApp Number</label>
+            <input type="tel" id="ctPhone" placeholder="Whatsapp Number" required>
+          </div>
+          <div class="field">
+            <label class="sr-only" for="ctPincode">PIN Code</label>
+            <input type="text" id="ctPincode" placeholder="PIN Code" required>
+          </div>
+          <div class="field">
+            <div class="bill-group-label">Monthly Electricity Bill <span class="info-dot" title="Your average monthly electricity bill before solar" style="width:14px;height:14px;border-radius:50%;border:1px solid var(--ink-faint);color:var(--ink-faint);font-size:10px;line-height:12px;text-align:center;font-weight:600;display:inline-flex;align-items:center;justify-content:center;">i</span></div>
+            <input type="hidden" id="ctBill" data-label="Monthly Electricity Bill" required>
+            <div class="bill-options" id="ctBillOptions" data-pill-target="ctBill">
+              <button type="button" class="bill-opt">Less than ₹1500</button>
+              <button type="button" class="bill-opt">₹1500 – ₹2500</button>
+              <button type="button" class="bill-opt">₹2500 – ₹4000</button>
+              <button type="button" class="bill-opt">₹4000 – ₹8000</button>
+              <button type="button" class="bill-opt">More than ₹8000</button>
+            </div>
+          </div>
+          <label class="consent"><input type="checkbox" required> I agree to be contacted by Archer Solar via call/WhatsApp, and accept the <a href="#" onclick="return false;">Terms of Use</a> and <a href="#" onclick="return false;">Privacy Policy</a>.</label>
+          <div class="submit-wrap">
+            <span class="slots-badge">Limited slots only!</span>
+            <button type="submit" class="btn btn-dark btn-block">Book a FREE Consultation</button>
+          </div>
+        </form>
+        <div class="lc-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.6"/></svg> No spam. Only a genuine callback.</div>
+      </div>
+      <div class="form-success" id="ctSuccess">
+        <div class="tick"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#16b378" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h4>Thanks — you're all set!</h4>
+        <p>One of our solar experts will call you within 24 hours to walk you through your options.</p>
+      </div>
       </div>
     </div>
   </div>

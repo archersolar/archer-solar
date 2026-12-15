@@ -160,27 +160,7 @@
     });
   }
 
-  /* lead form handling (client-side only — wire up to your CRM / Meta Lead endpoint) */
-  function handleLeadForm(formId, successId){
-    var form = document.getElementById(formId);
-    var success = document.getElementById(successId);
-    if(!form) return;
-    form.addEventListener("submit", function(e){
-      e.preventDefault();
-      if(!form.checkValidity()){ form.reportValidity(); return; }
-      var billInput = form.querySelector("#heroBill");
-      if(billInput && !billInput.value){
-        heroBillOptions.classList.add("invalid");
-        heroBillOptions.scrollIntoView({behavior: reduceMotion ? "auto" : "smooth", block:"center"});
-        return;
-      }
-      // TODO: send lead data to your CRM / webhook / Meta Conversions API here.
-      // if (typeof fbq === "function") { fbq('track', 'Lead'); }
-      form.parentElement.style.display = "none";
-      success.classList.add("show");
-    });
-  }
-  handleLeadForm("heroForm", "heroSuccess");
+  /* The hero form (#heroForm) is sent by the generic data-lead-success handler below. */
 
   /* generic lead forms on inner pages:
      <form data-lead-success="someSuccessId"> ... </form>
@@ -473,9 +453,9 @@ function leadFields(form){
     if(el.type === "checkbox" && !el.checked) return;
     var value = el.value;
     if(value == null || String(value).trim() === "") return;
-    var label = "";
+    var label = el.getAttribute("data-label") || "";
     var lab = el.id ? form.querySelector('label[for="' + el.id + '"]') : null;
-    if(lab) label = lab.textContent.trim();
+    if(!label && lab) label = lab.textContent.trim();
     if(!label) label = el.getAttribute("placeholder") || "";
     if(!label && el.previousElementSibling) label = el.previousElementSibling.textContent.trim();
     if(!label) label = el.name || el.id;
