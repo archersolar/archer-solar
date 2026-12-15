@@ -227,6 +227,8 @@
             form_id: form.id || form.getAttribute("data-lead-success") || "unknown"
           });
         }
+        /* Meta Pixel Lead, same rule: only after confirmed delivery. */
+        if(window.fbq){ fbq('track', 'Lead'); }
         var wrap = form.closest("[data-form-wrap]") || form.parentElement;
         wrap.style.display = "none";
         if(success){
